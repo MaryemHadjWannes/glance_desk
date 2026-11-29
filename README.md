@@ -23,7 +23,7 @@
 
 <p align="center">
   <a href="site/media/glance-desk-demo.mp4"><b>Simulator demo video</b></a> ·
-  <a href="#install-and-run"><b>Run locally</b></a> ·
+  <a href="https://glance-desk.pages.dev/"><b>Website</b></a> &middot; <a href="https://glance-desk.pages.dev/app/"><b>Browser demo</b></a> &middot; <a href="#install-and-run"><b>Run locally</b></a> ·
   <a href="docs/DEPLOY.md"><b>Deployment guide</b></a>
 </p>
 

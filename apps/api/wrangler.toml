@@ -28,10 +28,6 @@ MESSAGE_TTL_HOURS = "24"
 RATE_LIMIT_PER_MIN = "30"
 DEV_TOOLS = "0"
 
-# Telegram chats, inbox and workspace content. Drafts and receipts use ACTIONS. Create once with
-#   npx wrangler kv namespace create GLANCE_KV
-# then uncomment and paste the id. Without it the Worker keeps this state in memory:
-# fine locally, lost whenever Cloudflare recycles the isolate.
-# [[kv_namespaces]]
-# binding = "GLANCE_KV"
-# id = "paste-the-namespace-id-here"
+[[kv_namespaces]]
+binding = "GLANCE_KV"
+id = "df0c1f9909be473789b4bf4d7d276f2d"
