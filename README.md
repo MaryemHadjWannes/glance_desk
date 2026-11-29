@@ -22,12 +22,12 @@
 </p>
 
 <p align="center">
-  <a href="site/media/glance-desk-demo.mp4"><b>Simulator demo video</b></a> ·
-  <a href="https://glance-desk.pages.dev/"><b>Website</b></a> &middot; <a href="https://glance-desk.pages.dev/app/"><b>Browser demo</b></a> &middot; <a href="#install-and-run"><b>Run locally</b></a> ·
+  <a href="https://glance-desk.pages.dev/#film"><b>Watch the demo video</b></a> ·
+  <a href="https://glance-desk.pages.dev/"><b>Live project on Cloudflare</b></a> &middot; <a href="https://glance-desk.pages.dev/app/"><b>Browser demo</b></a> &middot; <a href="#install-and-run"><b>Run locally</b></a> ·
   <a href="docs/DEPLOY.md"><b>Deployment guide</b></a>
 </p>
 
-<p align="center"><a href="site/media/glance-desk-demo.mp4"><img src="docs/screens/real/film-poster.png" width="960" alt="Play the Glance Desk demo"></a></p>
+<p align="center"><a href="https://glance-desk.pages.dev/#film"><img src="docs/screens/real/film-poster.png" width="960" alt="Play the Glance Desk demo"></a></p>
 
 > **What Even AI can't do on its own.** Even AI answers questions. Glance Desk works inside the real work tools: it reads Calendar, Gmail, Drive, Notion and Telegram, drafts the reply, the meeting or the post, and writes it back only after a **YES** on the glasses.
 
