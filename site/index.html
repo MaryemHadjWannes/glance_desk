@@ -1,0 +1,782 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Glance Desk · your workday on Even G2</title>
+    <meta
+      name="description"
+      content="Glance Desk puts your next meeting, calendar, Gmail, Telegram, meeting notes and speaker notes on Even G2 glasses. Read at a glance, answer by voice, confirm with one tap."
+    />
+    <link rel="icon" type="image/svg+xml" href="logo.svg" />
+    <link rel="stylesheet" href="site.css" />
+  </head>
+  <body>
+    <div class="topbar">
+      Heads Up hackathon · Track 04 AI Assistants &amp; Work · Best Telegram integration
+    </div>
+    <header class="nav">
+      <a class="brand" href="#top"><img src="logo.svg" alt="" width="24" height="24" />Glance Desk</a>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#profiles">Who it’s for</a>
+        <a href="#telegram">Telegram</a>
+        <a href="#trust">Trust</a>
+        <a href="#day">Scenario</a>
+        <a href="#start">Get started</a>
+      </nav>
+      <a class="pill dark small" href="app/?tour=1">Try the demo</a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <p class="eyebrow">For Even G2</p>
+        <h1>Your work. Your world.<br />One glance.</h1>
+        <p class="lead">
+          The next meeting, your week, the emails and Telegram messages that need you, meeting notes and
+          speaker notes. Read it in a glance, answer in a few words, confirm with one tap.
+        </p>
+        <div class="ctas">
+          <a class="pill dark" href="app/?tour=1">Watch the guided tour</a>
+          <a class="pill" href="#film">Watch the 60-second video</a>
+        </div>
+        <p class="fine">Runs in your browser on demo data. No account, no key, nothing to install.</p>
+        <figure class="stage">
+          <div class="lens">
+            <img src="assets/screens/g2-meeting.png" alt="Next meeting on the G2 display" />
+          </div>
+          <figcaption>The G2 display: 576 × 288, green on see-through black.</figcaption>
+        </figure>
+      </section>
+
+      <section class="works">
+        <p class="eyebrow">Works with the apps you already use</p>
+        <ul class="tiles">
+          <li class="app-cal">
+            <img class="tile-ico" src="assets/icons/cal.png" alt="" width="36" height="36" />
+            <b>Google Calendar</b><span>next meeting · free days · add · move · invite</span>
+          </li>
+          <li class="app-gmail">
+            <img class="tile-ico" src="assets/icons/gmail.png" alt="" width="36" height="36" /><b>Gmail</b
+            ><span>reply · archive · email the team</span>
+          </li>
+          <li class="app-drive">
+            <img class="tile-ico" src="assets/icons/drive.png" alt="" width="36" height="36" /><b
+              >Google Drive</b
+            ><span>answers · a folder of files, summed up</span>
+          </li>
+          <li class="app-notion">
+            <img class="tile-ico" src="assets/icons/notion.png" alt="" width="36" height="36" /><b>Notion</b
+            ><span>notes · tasks · tick · page by email</span>
+          </li>
+          <li class="app-tg">
+            <img class="tile-ico" src="assets/icons/tg.png" alt="" width="36" height="36" /><b>Telegram</b
+            ><span>groups · bot · files · @mentions · reminders</span>
+          </li>
+          <li class="app-ai">
+            <img class="tile-ico" src="assets/icons/ai.png" alt="" width="36" height="36" /><b
+              >Claude · ChatGPT · Gemini</b
+            ><span>briefs · drafts · summaries</span>
+          </li>
+        </ul>
+        <p class="fine">
+          Whisper-compatible transcription handles spoken commands. A Cloudflare Worker connects the wearer’s
+          services.
+        </p>
+      </section>
+
+      <section class="statement">
+        <h2>Between two meetings, the phone is the wrong tool.</h2>
+        <p>
+          You take it out to see who is next, scan the work group, answer “yes, 3pm works”. Each look costs a
+          minute and your attention in the room. Glance Desk turns each of those checks into a glance.
+        </p>
+      </section>
+
+      <section id="day" class="day">
+        <div class="section-head">
+          <p class="eyebrow">The scenario</p>
+          <h2>A working day, phone in the bag.</h2>
+          <p>
+            Lea leads the product team at Northwind (demo data). Nine actions across seven apps, without
+            opening a laptop. Nothing leaves without her YES, and every answer says where it came from.
+          </p>
+        </div>
+        <ol class="day-list">
+          <li>
+            <div class="lens"><img loading="lazy" src="assets/screens/g2-meeting.png" alt="A glance" /></div>
+            <p class="day-time">08:46</p>
+            <h3>A glance</h3>
+            <p>The design review is in 14 minutes, with Anna and Tom.</p>
+            <p class="day-result">
+              <img src="assets/icons/cal.png" alt="" width="18" height="18" /><span
+                >Read from Google Calendar</span
+              >
+            </p>
+          </li>
+          <li>
+            <div class="lens">
+              <img loading="lazy" src="assets/screens/g2-brief.png" alt="Tap: the brief" />
+            </div>
+            <p class="day-time">08:47</p>
+            <h3>Tap: the brief</h3>
+            <p>What it is about, what Anna asked, what is still open.</p>
+            <p class="day-result">
+              <img src="assets/icons/cal.png" alt="" width="18" height="18" /><img
+                src="assets/icons/notion.png"
+                alt=""
+                width="18"
+                height="18"
+              /><img src="assets/icons/drive.png" alt="" width="18" height="18" /><img
+                src="assets/icons/gmail.png"
+                alt=""
+                width="18"
+                height="18"
+              /><img src="assets/icons/tg.png" alt="" width="18" height="18" /><span
+                >Five apps in three lines, with sources</span
+              >
+            </p>
+          </li>
+          <li>
+            <div class="lens"><img loading="lazy" src="assets/screens/g2-answer-price.png" alt="Ask" /></div>
+            <p class="day-time">08:48</p>
+            <h3>Ask</h3>
+            <p>“What is the annual price per seat?”</p>
+            <p class="day-result">
+              <img src="assets/icons/drive.png" alt="" width="18" height="18" /><span
+                >Found in Pricing proposal v3. No source, no answer.</span
+              >
+            </p>
+          </li>
+          <li>
+            <div class="lens">
+              <img loading="lazy" src="assets/screens/g2-confirm-email.png" alt="Answer Anna" />
+            </div>
+            <p class="day-time">08:50</p>
+            <h3>Answer Anna</h3>
+            <p>Hold: “annual first, 20% off”. Read the draft. YES.</p>
+            <p class="day-result">
+              <img src="assets/icons/gmail.png" alt="" width="18" height="18" /><span
+                >Sent in the Gmail thread, receipt in Telegram</span
+              >
+            </p>
+          </li>
+          <li>
+            <div class="lens">
+              <img loading="lazy" src="assets/screens/g2-confirm-notes.png" alt="Notes in the room" />
+            </div>
+            <p class="day-time">09:10</p>
+            <h3>Notes in the room</h3>
+            <p>“note: Anna wants annual pricing first”. After: “send notes to the team”.</p>
+            <p class="day-result">
+              <img src="assets/icons/tg.png" alt="" width="18" height="18" /><span
+                >A summary with next steps in the team group</span
+              >
+            </p>
+          </li>
+          <li>
+            <div class="lens">
+              <img loading="lazy" src="assets/screens/g2-file.png" alt="A PDF arrives" />
+            </div>
+            <p class="day-time">10:15</p>
+            <h3>A PDF arrives</h3>
+            <p>Tom sends the board report to the bot.</p>
+            <p class="day-result">
+              <img src="assets/icons/tg.png" alt="" width="18" height="18" /><img
+                src="assets/icons/ai.png"
+                alt=""
+                width="18"
+                height="18"
+              /><span>Summary in Telegram and on the glasses</span>
+            </p>
+          </li>
+          <li>
+            <div class="lens">
+              <img loading="lazy" src="assets/screens/g2-confirm-meeting.png" alt="Book the launch review" />
+            </div>
+            <p class="day-time">10:20</p>
+            <h3>Book the launch review</h3>
+            <p>“Add a meeting launch review tomorrow at 3pm with the team.”</p>
+            <p class="day-result">
+              <img src="assets/icons/cal.png" alt="" width="18" height="18" /><img
+                src="assets/icons/gmail.png"
+                alt=""
+                width="18"
+                height="18"
+              /><img src="assets/icons/tg.png" alt="" width="18" height="18" /><span
+                >Event, invitations by email, a post with @mentions</span
+              >
+            </p>
+          </li>
+          <li>
+            <div class="lens"><img loading="lazy" src="assets/screens/g2-tasks-ticked.png" alt="Done" /></div>
+            <p class="day-time">10:21</p>
+            <h3>Done</h3>
+            <p>Tap “Send the pricing mockups”.</p>
+            <p class="day-result">
+              <img src="assets/icons/notion.png" alt="" width="18" height="18" /><span>Ticked in Notion</span>
+            </p>
+          </li>
+          <li>
+            <div class="lens"><img loading="lazy" src="assets/screens/g2-present.png" alt="Present" /></div>
+            <p class="day-time">17:00</p>
+            <h3>Present</h3>
+            <p>Speaker notes, one slide at a time, with a timer.</p>
+            <p class="day-result">
+              <img src="assets/icons/tg.png" alt="" width="18" height="18" /><span
+                >Sent earlier with /presentation</span
+              >
+            </p>
+          </li>
+        </ol>
+
+        <p class="center"><a class="pill dark" href="app/?tour=1">Run it in your browser</a></p>
+      </section>
+
+      <section id="film" class="screens">
+        <div class="section-head">
+          <h2>A minute on the glasses.</h2>
+          <p>
+            Read a meeting brief and a Drive summary. Watch the wearer review a Telegram reply, approve its
+            destination and see the receipt. Recorded on the official Even Hub simulator with fictional work
+            data.
+          </p>
+        </div>
+        <video
+          controls
+          playsinline
+          preload="metadata"
+          aria-label="Glance Desk demonstration with English captions in the picture"
+          poster="assets/validation/meeting-brief.png"
+          style="
+            display: block;
+            width: min(100%, 920px);
+            margin: auto;
+            background: #101812;
+            border-radius: 16px;
+          "
+          src="media/glance-desk-demo.mp4"
+        ></video>
+      </section>
+      <section id="profiles" class="works role-showcase">
+        <div class="section-head">
+          <p class="eyebrow">Who it’s for</p>
+          <h2>One assistant. Seven ways to work.</h2>
+          <p>
+            Compare priorities on the same fictional workspace. Each role changes what comes first, not what
+            you can do. Try a daily brief or open the full demo and use the example command.
+          </p>
+        </div>
+        <ul class="tiles role-grid">
+          <li>
+            <a class="role-title" href="app/?profile=manager&amp;show=daily"><b>Manager</b></a>
+            <span>Brief the next meeting and prepare a schedule change.</span>
+            <p><b>Try saying:</b> <i>Prepare my next meeting</i></p>
+            <p>Read the sourced brief, then review a proposed calendar change.</p>
+            <p class="role-apps">Calendar · Gmail · Drive · Notion · Telegram</p>
+            <div class="role-actions">
+              <a class="pill dark small" href="app/?profile=manager&amp;show=daily">Try daily brief</a>
+              <a class="pill small" href="app/?profile=manager">Open full demo</a>
+            </div>
+          </li>
+          <li>
+            <a class="role-title" href="app/?profile=student&amp;show=daily"
+              ><b>Student &amp; researcher</b></a
+            >
+            <span>Read a document and draft a revision task.</span>
+            <p><b>Try saying:</b> <i>Find file Onboarding spec, create revision task</i></p>
+            <p>Use a shared document as study material and review the proposed Notion task.</p>
+            <p class="role-apps">Drive · Notion</p>
+            <div class="role-actions">
+              <a class="pill dark small" href="app/?profile=student&amp;show=daily">Try daily brief</a>
+              <a class="pill small" href="app/?profile=student">Open full demo</a>
+            </div>
+          </li>
+          <li>
+            <a class="role-title" href="app/?profile=engineer&amp;show=daily"
+              ><b>Engineer &amp; technician</b></a
+            >
+            <span>Inspect a specification and share its existing link.</span>
+            <p><b>Try saying:</b> <i>Find file Partner programme, requirements checklist</i></p>
+            <p>Review extracted requirements with source references before sharing.</p>
+            <p class="role-apps">Drive · Gmail · Telegram</p>
+            <div class="role-actions">
+              <a class="pill dark small" href="app/?profile=engineer&amp;show=daily">Try daily brief</a>
+              <a class="pill small" href="app/?profile=engineer">Open full demo</a>
+            </div>
+          </li>
+          <li>
+            <a class="role-title" href="app/?profile=sales&amp;show=daily"><b>Sales &amp; consultant</b></a>
+            <span>Check pricing and draft a follow-up email.</span>
+            <p><b>Try saying:</b> <i>Email Anna: follow up on annual pricing</i></p>
+            <p>Review the recipient and message before confirming in the fictional workspace.</p>
+            <p class="role-apps">Gmail · Contacts · Notion</p>
+            <div class="role-actions">
+              <a class="pill dark small" href="app/?profile=sales&amp;show=daily">Try daily brief</a>
+              <a class="pill small" href="app/?profile=sales">Open full demo</a>
+            </div>
+          </li>
+          <li>
+            <a class="role-title" href="app/?profile=developer&amp;show=daily"
+              ><b>Developer &amp; freelancer</b></a
+            >
+            <span>Ask a documentation question and inspect open tasks.</span>
+            <p><b>Try saying:</b> <i>Search my workspace for onboarding</i></p>
+            <p>Compare matches by source, then consult files or tasks.</p>
+            <p class="role-apps">Drive · Notion · recent messages and events</p>
+            <div class="role-actions">
+              <a class="pill dark small" href="app/?profile=developer&amp;show=daily">Try daily brief</a>
+              <a class="pill small" href="app/?profile=developer">Open full demo</a>
+            </div>
+          </li>
+          <li>
+            <a class="role-title" href="app/?profile=admin&amp;show=daily"><b>Administration</b></a>
+            <span>Triage messages and look for a free slot.</span>
+            <p><b>Try saying:</b> <i>When am I free tomorrow?</i></p>
+            <p>Read a calculated calendar answer, then review the inbox.</p>
+            <p class="role-apps">Calendar · Gmail</p>
+            <div class="role-actions">
+              <a class="pill dark small" href="app/?profile=admin&amp;show=daily">Try daily brief</a>
+              <a class="pill small" href="app/?profile=admin">Open full demo</a>
+            </div>
+          </li>
+          <li>
+            <a class="role-title" href="app/?profile=custom&amp;show=daily"><b>Custom</b></a>
+            <span>Choose a landing space and save your own shortcuts.</span>
+            <p><b>Try saying:</b> <i>Daily brief</i></p>
+            <p>Choose your own priority type and compare the resulting Today view.</p>
+            <p class="role-apps">All configured sources</p>
+            <div class="role-actions">
+              <a class="pill dark small" href="app/?profile=custom&amp;show=daily">Try daily brief</a>
+              <a class="pill small" href="app/?profile=custom">Open full demo</a>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <section class="statement" id="daily-context">
+        <h2>Know what needs your attention today.</h2>
+        <p>
+          Today shows up to three priorities with sources and reasons. Each role above opens its own daily
+          brief on the same fictional workspace. Commands are examples to try, not automatic writes.
+        </p>
+        <div class="ctas">
+          <a class="pill dark" href="app/?profile=manager&amp;show=daily">Manager daily brief</a>
+          <a class="pill" href="app/?profile=student&amp;show=daily">Student daily brief</a>
+        </div>
+      </section>
+      <section id="features" class="features">
+        <div class="section-head">
+          <p class="eyebrow">Features</p>
+          <h2>Made for the moments between meetings.</h2>
+        </div>
+
+        <article class="feature">
+          <div class="lens"><img loading="lazy" src="assets/screens/g2-brief.png" alt="Meeting brief" /></div>
+          <div class="copy">
+            <p class="eyebrow tag app-cal">Before a meeting · Calendar, Notion, Drive, Gmail, Telegram</p>
+            <h3>Three lines, with their sources.</h3>
+            <p>
+              Minutes to go, who and where. Tap for a brief built from Google Calendar, Notion, Google Drive,
+              Gmail and Telegram. The last line names every source and the model that wrote it.
+            </p>
+            <ul class="chips">
+              <li>Tap · brief</li>
+              <li>Hold · ask</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="feature flip">
+          <div class="lens">
+            <img loading="lazy" src="assets/screens/g2-calendar-week.png" alt="Week load" />
+          </div>
+          <div class="copy">
+            <p class="eyebrow tag app-cal">Planning the week · Google Calendar</p>
+            <h3>A calendar you read in two seconds.</h3>
+            <p>
+              Month, week load, two months side by side. Ask <i>“which day is busiest next week?”</i> or
+              <i>“when am I free tomorrow?”</i>. The answer is counted from your events, not guessed by a
+              model.
+            </p>
+            <ul class="chips">
+              <li>“Which days are free?”</li>
+              <li>“Move my next meeting by 30 minutes”</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="feature">
+          <div class="lens">
+            <img loading="lazy" src="assets/screens/g2-email.png" alt="An email with its triage rule" />
+          </div>
+          <div class="copy">
+            <p class="eyebrow tag app-gmail">Inbox in 30 seconds · Gmail</p>
+            <h3>Gmail, sorted by what to do.</h3>
+            <p>
+              One email per glance, with the named rule that sorted it: <b>REPLY</b>, <b>ACT</b>,
+              <b>READ</b> or <b>ARCHIVE</b>. Tap for an AI reply in the thread, or hold and say the gist.
+            </p>
+            <ul class="chips">
+              <li>Tap · AI reply</li>
+              <li>“Archive”</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="feature flip">
+          <div class="lens">
+            <img loading="lazy" src="assets/screens/g2-voice-note.png" alt="A Telegram voice note as text" />
+          </div>
+          <div class="copy">
+            <p class="eyebrow tag app-tg">Messages · Telegram</p>
+            <h3>Only the chats you picked.</h3>
+            <p>
+              Groups, topics, channels. Voice notes arrive as text. Tap for an AI draft; YES replies to that
+              exact message.
+            </p>
+            <ul class="chips">
+              <li>“Yes, 3pm works”</li>
+              <li>YES · sent in place</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="feature">
+          <div class="lens">
+            <img loading="lazy" src="assets/screens/g2-confirm-notes.png" alt="Notes ready to share" />
+          </div>
+          <div class="copy">
+            <p class="eyebrow tag app-notion">During the meeting · notes to Telegram</p>
+            <h3>Notes by voice, shared to the team.</h3>
+            <p>
+              <i>“Note: Tom owns pricing.”</i> Notes attach to the meeting and stay private.
+              <i>“Send notes to Northwind”</i>: the assistant writes a summary with next steps, YES posts it
+              in the group.
+            </p>
+            <ul class="chips">
+              <li>Hold · note</li>
+              <li>YES · posted in Telegram</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="feature flip">
+          <div class="lens">
+            <img loading="lazy" src="assets/screens/g2-present.png" alt="Presenter notes" />
+          </div>
+          <div class="copy">
+            <p class="eyebrow tag app-tg">On stage · /presentation</p>
+            <h3>Speaker notes, without paper.</h3>
+            <p>
+              Send them to the bot with <code>/presentation</code>. On the glasses: one slide at a time, a
+              timer, a progress bar. Tap for the next page.
+            </p>
+            <ul class="chips">
+              <li>/presentation</li>
+              <li>Tap · next</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="feature">
+          <div class="lens">
+            <img loading="lazy" src="assets/screens/g2-files.png" alt="Files from Telegram and Drive" />
+          </div>
+          <div class="copy">
+            <p class="eyebrow tag app-ai">Files · Telegram + Drive + AI</p>
+            <h3>Every file, summed up. Forward it with a tag.</h3>
+            <p>
+              Send a PDF, Word, PowerPoint or text file to the bot, or keep it in a Drive folder. Menu →
+              <b>Files</b>: new ones are marked, tap shows the summary. Hold and say
+              <i>“to the team, tag Anna: check the numbers”</i>: YES forwards it in the team group.
+            </p>
+            <ul class="chips">
+              <li>📎 PDF · .docx · .pptx · .txt</li>
+              <li>● new · ○ opened</li>
+              <li>Hold · forward</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="feature flip">
+          <div class="lens">
+            <img loading="lazy" src="assets/screens/g2-confirm-meeting.png" alt="A new meeting to confirm" />
+          </div>
+          <div class="copy">
+            <p class="eyebrow tag app-cal">Team · Calendar + Gmail + Telegram + Notion</p>
+            <h3>Meetings, emails and tasks for the team.</h3>
+            <p>
+              <i>“Add a meeting launch review tomorrow at 3pm with the team”</i>: the event, invitations by
+              email and a post in the group with each @name. <i>“Email the team the design review page”</i>,
+              <i>“remind the team about …”</i>, <i>“tick send the mockups”</i>. Your team is a list of
+              contacts you set once.
+            </p>
+            <ul class="chips">
+              <li>Invite · move · remind</li>
+              <li>Tasks · tap to tick</li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <section class="screens">
+        <div class="section-head">
+          <p class="eyebrow">On the glasses</p>
+          <h2>One thing per screen.</h2>
+          <p>Black is see-through, so few pixels are lit. A header, one card, one line, the gestures.</p>
+        </div>
+        <div class="grid">
+          <figure>
+            <div class="lens"><img loading="lazy" src="assets/screens/g2-calendar-day.png" alt="" /></div>
+            <figcaption>Month and agenda</figcaption>
+          </figure>
+          <figure>
+            <div class="lens"><img loading="lazy" src="assets/screens/g2-answer-busiest.png" alt="" /></div>
+            <figcaption>Busiest day</figcaption>
+          </figure>
+          <figure>
+            <div class="lens"><img loading="lazy" src="assets/screens/g2-confirm-email.png" alt="" /></div>
+            <figcaption>YES / NO</figcaption>
+          </figure>
+          <figure>
+            <div class="lens"><img loading="lazy" src="assets/screens/g2-listening.png" alt="" /></div>
+            <figcaption>Listening</figcaption>
+          </figure>
+          <figure>
+            <div class="lens"><img loading="lazy" src="assets/screens/g2-notes.png" alt="" /></div>
+            <figcaption>Meeting notes</figcaption>
+          </figure>
+          <figure>
+            <div class="lens"><img loading="lazy" src="assets/screens/g2-slides.png" alt="" /></div>
+            <figcaption>Slides</figcaption>
+          </figure>
+          <figure>
+            <div class="lens"><img loading="lazy" src="assets/screens/g2-answer-general.png" alt="" /></div>
+            <figcaption>Labelled answer</figcaption>
+          </figure>
+          <figure>
+            <div class="lens"><img loading="lazy" src="assets/screens/g2-tasks-ticked.png" alt="" /></div>
+            <figcaption>Notion tasks</figcaption>
+          </figure>
+          <figure>
+            <div class="lens"><img loading="lazy" src="assets/screens/g2-file.png" alt="" /></div>
+            <figcaption>File summary</figcaption>
+          </figure>
+        </div>
+        <div class="gestures">
+          <span><b>Tap</b> open · choose</span>
+          <span><b>Swipe</b> next</span>
+          <span><b>Hold</b> speak</span>
+          <span><b>Double-tap</b> back · cancel</span>
+        </div>
+      </section>
+
+      <section id="how" class="how">
+        <div class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2>From a phrase to a sent reply.</h2>
+          <p>Every box names the file that does it, so you can go from the picture to the code.</p>
+        </div>
+        <figure class="sketch wide">
+          <img
+            loading="lazy"
+            src="assets/diagrams/system.svg"
+            alt="System: glasses, phone app, Cloudflare Worker, and the apps it calls"
+          />
+        </figure>
+        <div class="sketches">
+          <figure class="sketch">
+            <img loading="lazy" src="assets/diagrams/voice.svg" alt="Voice to action" />
+            <figcaption>
+              <b>Voice → action.</b> Rules decide what a phrase means; a model only writes words.
+            </figcaption>
+          </figure>
+          <figure class="sketch">
+            <img loading="lazy" src="assets/diagrams/write.svg" alt="Draft, YES, receipt" />
+            <figcaption>
+              <b>Review before delivery.</b> Read the destination and complete draft before confirming its
+              single-use ID.
+            </figcaption>
+          </figure>
+          <figure class="sketch">
+            <img loading="lazy" src="assets/diagrams/ai.svg" alt="Provenance and fallback" />
+            <figcaption>
+              <b>Every answer says where it came from.</b> If the model fails, the rules answer and say why.
+            </figcaption>
+          </figure>
+          <figure class="sketch">
+            <img loading="lazy" src="assets/diagrams/telegram.svg" alt="Telegram in and out" />
+            <figcaption>
+              <b>Telegram in and out.</b> Only watched chats are kept; the bot uses the same drafts.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="telegram" class="telegram">
+        <div class="copy">
+          <p class="eyebrow">Best Telegram integration</p>
+          <h2>Your assistant, also in your pocket.</h2>
+          <p>
+            The same assistant answers in your private chat with the bot, with buttons for every write. A YES
+            on the glasses leaves a receipt there.
+          </p>
+          <table class="cmds">
+            <tr>
+              <td><code>/next</code> <code>/brief</code></td>
+              <td>next meeting, 3-line brief</td>
+            </tr>
+            <tr>
+              <td><code>/mail</code></td>
+              <td>emails worth acting on, ✍️ Reply · 🗄 Archive</td>
+            </tr>
+            <tr>
+              <td><code>/calendar</code></td>
+              <td>busiest or free day, counted</td>
+            </tr>
+            <tr>
+              <td><code>/notes</code></td>
+              <td>meeting notes, 📤 share to a group</td>
+            </tr>
+            <tr>
+              <td><code>/presentation</code></td>
+              <td>speaker notes for the glasses</td>
+            </tr>
+            <tr>
+              <td><code>/actions</code></td>
+              <td>review pending drafts and recent outcomes</td>
+            </tr>
+            <tr>
+              <td><code>/ai</code></td>
+              <td>Claude · ChatGPT · Gemini, one button each</td>
+            </tr>
+            <tr>
+              <td><code>/watch</code> <code>/forget</code></td>
+              <td>pick the chats · clear stored messages</td>
+            </tr>
+          </table>
+        </div>
+        <div class="phones">
+          <img loading="lazy" src="assets/screens/sim/telegram-review.png" alt="Demo Telegram draft review" />
+          <img loading="lazy" src="assets/screens/sim/telegram-result.png" alt="Demo action receipt" />
+        </div>
+      </section>
+
+      <section id="trust" class="trust">
+        <div class="section-head">
+          <p class="eyebrow">Trust</p>
+          <h2>Built so you can rely on it.</h2>
+        </div>
+        <div class="cols">
+          <div>
+            <h3>Review a draft before sending</h3>
+            <p>
+              Replies, archives, new tasks, shared notes and calendar changes open for review. Double-tap to
+              cancel. Checking a task or dictating a private note takes effect immediately.
+            </p>
+          </div>
+          <div>
+            <h3>Every answer is labelled</h3>
+            <p>
+              Engine, model and time on each answer. If the model fails, the rules answer:
+              <code>rules · Claude: HTTP 401</code>.
+            </p>
+          </div>
+          <div>
+            <h3>You choose the chats</h3>
+            <p>
+              Everything else is dropped on arrival. Messages expire after 24 h, notes after 12 h.
+              <code>/forget</code> clears stored inbox messages.
+            </p>
+          </div>
+          <div>
+            <h3>Keys stay on the server</h3>
+            <p>
+              The glasses app holds none. Gmail is never deleted from; Drive is read-only. Audio is not
+              stored.
+            </p>
+          </div>
+        </div>
+        <div class="rules">
+          <p class="eyebrow">Email triage · first match wins</p>
+          <ol>
+            <li><span>question with a deadline</span><b>REPLY</b></li>
+            <li><span>direct question</span><b>REPLY</b></li>
+            <li><span>document to sign or pay</span><b>ACT</b></li>
+            <li><span>for your information</span><b>READ</b></li>
+            <li><span>automated sender</span><b>ARCHIVE</b></li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="start" class="start">
+        <div class="section-head">
+          <p class="eyebrow">Get started</p>
+          <h2>Three ways to try it.</h2>
+        </div>
+        <div class="cards">
+          <div>
+            <h3>In your browser</h3>
+            <p>The real app and API code, on demo data, with a guided tour.</p>
+            <a class="pill dark small" href="app/?tour=1">Start the tour</a>
+          </div>
+          <div>
+            <h3>In the simulator</h3>
+            <p>API, app and the Even Hub simulator together.</p>
+            <pre>
+npm install
+npm run demo:sim:linux</pre>
+          </div>
+          <div>
+            <h3>With your accounts</h3>
+            <p>Free AI, paid keys or none: the setup asks.</p>
+            <pre>
+npm run setup
+npm run verify
+npm run dev:sim:linux</pre>
+          </div>
+        </div>
+        <p class="fine center">
+          Real glasses: <a href="download/glance-desk-demo.ehpk">download the demo package</a> and install it
+          as a private build from Even Hub.
+        </p>
+      </section>
+      <section class="statement">
+        <h2>Who runs it?</h2>
+        <p>
+          The personal edition is self-hosted. A managed team service with hosted setup and administration is
+          a proposed paid offering. The demo uses fictional data and runs entirely in the browser.
+        </p>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-cols">
+        <div class="brand"><img src="logo.svg" alt="" width="24" height="24" />Glance Desk</div>
+        <div>
+          <h4>Try</h4>
+          <a href="app/?tour=1">Guided tour</a>
+          <a href="app/">Live demo</a>
+          <a href="download/glance-desk-demo.ehpk">Demo package</a>
+        </div>
+        <div>
+          <h4>Docs</h4>
+          <a href="https://github.com/aminebenkhaled-meca/glance_desk#readme">README</a>
+          <a href="https://github.com/aminebenkhaled-meca/glance_desk/blob/main/docs/ARCHITECTURE.md"
+            >Architecture</a
+          >
+          <a href="https://github.com/aminebenkhaled-meca/glance_desk/blob/main/docs/DEPLOY.md">Deploy</a>
+        </div>
+        <div>
+          <h4>Project</h4>
+          <a href="https://github.com/aminebenkhaled-meca/glance_desk">Source on GitHub</a>
+          <a href="https://github.com/aminebenkhaled-meca/glance_desk/blob/main/PRIVACY.md">Privacy</a>
+          <a href="https://github.com/aminebenkhaled-meca/glance_desk/blob/main/LICENSE">MIT licence</a>
+        </div>
+      </div>
+      <p class="fine">
+        An independent project for Even G2, built for the Heads Up hackathon. Not made by Even Realities.
+      </p>
+    </footer>
+  </body>
+</html>

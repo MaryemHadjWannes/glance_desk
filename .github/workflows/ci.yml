@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+    branches: [main, 'feature/**']
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run format:check
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+      - run: npm run pack:demo
+      - run: npm run secrets:scan
+      - name: Exercise HTTP workflows against the local Worker and Durable Object
+        shell: bash
+        run: |
+          npm run dev:demo -w @glance/api > "$RUNNER_TEMP/glance-worker.log" 2>&1 &
+          worker=$!
+          trap 'kill "$worker" 2>/dev/null || true' EXIT
+          curl --retry 40 --retry-all-errors --retry-delay 1 -fsS http://127.0.0.1:8787/api/health
+          npm run e2e
+      - uses: actions/upload-artifact@v4
+        with:
+          name: glance-desk-demo
+          path: apps/glasses/glance-desk-demo.ehpk
+          if-no-files-found: error

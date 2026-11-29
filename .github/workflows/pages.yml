@@ -1,0 +1,44 @@
+name: Demo site
+
+# Publishes the project site to GitHub Pages: the project page at / and the no-install demo at /app/
+# (the real app and the real API code, running in the browser on demo data; no server, no keys),
+# plus the demo .ehpk for real glasses at /download/.
+# One-time setup: Settings → Pages → Build and deployment → Source: GitHub Actions.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run pack:demo -w @glance/glasses
+      - run: npm run site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,37 @@
+name = "glance-desk-api"
+main = "src/worker.ts"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[durable_objects.bindings]]
+name = "ACTIONS"
+class_name = "ActionBook"
+
+[[migrations]]
+tag = "v1-actions"
+new_sqlite_classes = ["ActionBook"]
+
+# Non-secret configuration. Secrets are set with `wrangler secret put <NAME>` (docs/SECRETS.md):
+#   APP_TOKEN, ANTHROPIC_API_KEY, OPENAI_API_KEY, OPENROUTER_API_KEY (any of the three),
+#   STT_API_KEY, TG_BOT_TOKEN, TG_WEBHOOK_SECRET, GOOGLE_CLIENT_SECRET, GOOGLE_REFRESH_TOKEN, NOTION_TOKEN
+[vars]
+MOCK = "0"
+AI_DEFAULT = "claude"   # claude | chatgpt | gemini | openrouter (any engine with a key can be picked at runtime)
+STT_BASE_URL = "https://api.groq.com/openai/v1"
+STT_MODEL = "whisper-large-v3-turbo"
+GOOGLE_CLIENT_ID = ""
+GOOGLE_CALENDAR_ID = "primary"
+GOOGLE_SERVICES = "calendar,gmail,drive"
+NOTION_TASKS_DB = ""
+TG_OWNER_ID = ""
+MESSAGE_TTL_HOURS = "24"
+RATE_LIMIT_PER_MIN = "30"
+DEV_TOOLS = "0"
+
+# Telegram chats, inbox and workspace content. Drafts and receipts use ACTIONS. Create once with
+#   npx wrangler kv namespace create GLANCE_KV
+# then uncomment and paste the id. Without it the Worker keeps this state in memory:
+# fine locally, lost whenever Cloudflare recycles the isolate.
+# [[kv_namespaces]]
+# binding = "GLANCE_KV"
+# id = "paste-the-namespace-id-here"

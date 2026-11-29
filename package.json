@@ -1,0 +1,62 @@
+{
+  "name": "glance-desk",
+  "private": true,
+  "version": "0.2.0",
+  "description": "Your workday on Even G2 glasses: meeting briefs, Gmail, Notion, Drive and Telegram. Read at a glance, answer by voice, confirm with one tap.",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "packages/shared",
+    "apps/api",
+    "apps/glasses"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n api,app -c blue,green \"npm:dev:api\" \"npm:dev:app\"",
+    "demo": "concurrently -k -n api,app -c blue,green \"npm run dev:demo -w @glance/api\" \"npm:dev:app\"",
+    "dev:api": "npm run dev -w @glance/api",
+    "dev:app": "node scripts/wait-api.mjs && npm run dev -w @glance/glasses",
+    "demo:sim": "concurrently -k -n api,app,g2 -c blue,green,magenta \"npm run dev:demo -w @glance/api\" \"npm:dev:app\" \"node scripts/wait-api.mjs http://localhost:5173 && npm run simulate\"",
+    "demo:sim:linux": "concurrently -k -n api,app,g2 -c blue,green,magenta \"npm run dev:demo -w @glance/api\" \"npm:dev:app\" \"node scripts/wait-api.mjs http://localhost:5173 && npm run simulate:linux\"",
+    "dev:sim:linux": "concurrently -k -n api,app,g2 -c blue,green,magenta \"npm:dev:api\" \"npm:dev:app\" \"node scripts/wait-api.mjs http://localhost:5173 && npm run simulate:linux\"",
+    "dev:sim": "concurrently -k -n api,app,g2 -c blue,green,magenta \"npm:dev:api\" \"npm:dev:app\" \"node scripts/wait-api.mjs http://localhost:5173 && npm run simulate\"",
+    "simulate": "node scripts/simulator.mjs",
+    "simulate:linux": "GDK_BACKEND=x11 node scripts/simulator.mjs",
+    "build": "npm run build -w @glance/glasses",
+    "build:demo": "npm run build:demo -w @glance/glasses",
+    "pack:demo": "npm run pack:demo -w @glance/glasses",
+    "demo:site": "npm run build:demo -w @glance/glasses && node scripts/build-site.mjs serve",
+    "site": "node scripts/build-site.mjs",
+    "pack": "npm run pack -w @glance/glasses",
+    "deploy:api": "npm run deploy -w @glance/api",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm test --workspaces --if-present",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "npm run format:check && npm run lint && npm run typecheck && npm test && npm run build",
+    "e2e": "bash scripts/e2e.sh",
+    "tg:webhook": "node scripts/telegram.mjs webhook",
+    "tg:poll": "node scripts/telegram.mjs poll",
+    "google:auth": "node scripts/google-auth.mjs",
+    "icon": "node scripts/make-icon.mjs",
+    "seed:live": "node scripts/seed-live.mjs",
+    "verify": "node scripts/verify-live.mjs",
+    "secrets:scan": "bash scripts/secrets-scan.sh",
+    "setup": "node scripts/setup.mjs",
+    "doctor": "node scripts/doctor.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "@types/node": "^22.20.5",
+    "concurrently": "^9.2.0",
+    "cross-env": "^7.0.3",
+    "eslint": "^9.39.0",
+    "prettier": "^3.6.0",
+    "tsx": "^4.20.0",
+    "typescript": "~5.9.0",
+    "typescript-eslint": "^8.46.0"
+  }
+}

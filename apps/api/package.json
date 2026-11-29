@@ -1,0 +1,21 @@
+{
+  "name": "@glance/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Cloudflare Worker: Telegram, Google Calendar, Notion, AI and speech-to-text for the glasses app.",
+  "scripts": {
+    "dev": "node ../../scripts/dev-api.mjs",
+    "dev:demo": "node -e \"require('fs').rmSync('.wrangler/demo-state',{recursive:true,force:true})\" && wrangler dev --port 8787 --var MOCK:1 --persist-to .wrangler/demo-state",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.test.json",
+    "test": "cross-env TZ=UTC node --import tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@glance/shared": "*"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261101.0",
+    "wrangler": "^4.40.0"
+  }
+}

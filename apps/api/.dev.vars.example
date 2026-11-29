@@ -1,0 +1,54 @@
+# Copy to apps/api/.dev.vars (git-ignored) and fill in what you use.
+# MOCK=1 runs everything offline with demo data and needs none of the keys below.
+MOCK=1
+
+# Shared token the glasses app sends in x-app-token. Required unless MOCK=1.  openssl rand -hex 24
+APP_TOKEN=
+
+# AI assistants (Track 04 apps: Claude, ChatGPT, OpenRouter). Set one or more keys: every engine
+# with a key can be picked at runtime ("use Gemini", the companion page, or /ai in Telegram).
+# Gemini is reached through OpenRouter.
+ANTHROPIC_API_KEY=
+OPENAI_API_KEY=
+OPENROUTER_API_KEY=
+# claude | chatgpt | gemini | openrouter
+AI_DEFAULT=claude
+# 1 = free: with an OpenRouter key, only OpenRouter's free models (openrouter/free) are used,
+# about 50 requests a day, no card. With no AI key at all, the built-in rules write everything.
+AI_FREE=
+# Optional model overrides
+CLAUDE_MODEL=
+CHATGPT_MODEL=
+GEMINI_MODEL=
+OPENROUTER_MODEL=
+
+# Speech-to-text (Whisper-compatible endpoint; infrastructure, not a product feature)
+STT_API_KEY=
+STT_BASE_URL=https://api.groq.com/openai/v1
+STT_MODEL=whisper-large-v3-turbo
+STT_LANGUAGE=
+
+# Telegram bot (BotFather) + webhook secret (16-256 chars of A-Z a-z 0-9 _ -)
+TG_BOT_TOKEN=
+TG_WEBHOOK_SECRET=
+TG_OWNER_ID=
+
+# Google Workspace: Calendar, Gmail, Drive (one OAuth client + refresh token from `npm run google:auth`)
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=
+GOOGLE_REFRESH_TOKEN=
+GOOGLE_CALENDAR_ID=primary
+GOOGLE_SERVICES=calendar,gmail,drive
+# Optional: one Drive folder (its id, or the folder link) listed in Files on the glasses
+GOOGLE_DRIVE_FOLDER=
+
+# Notion (internal integration token; database id of your Tasks database)
+NOTION_TOKEN=
+NOTION_TASKS_DB=
+# The Tasks database needs a title column and a checkbox column (named Done, if there are several)
+
+# Your team: up to 10 people, "Name <email> @telegram" separated by ";". Used by "email Anna …",
+# "email the team …", "add a meeting … with the team", "remind the team …". Also editable with
+# /contacts in Telegram or on the phone page (Files · Tasks tab).
+# Example: CONTACTS=Anna Roy <anna@company.com> @annaroy; Tom Becker <tom@company.com> @tombecker
+CONTACTS=
