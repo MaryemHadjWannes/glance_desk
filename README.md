@@ -103,6 +103,8 @@ Then `npm run dev:sim:linux` (API, app and simulator) and, in a second terminal,
 
 Every box names the file that does it. More in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
+![Architecture: G2 glasses, phone app, Cloudflare Worker, work apps, AI and Telegram](docs/diagrams/architecture.png)
+
 ![System: glasses, phone app, Cloudflare Worker, and the apps it calls](docs/diagrams/system.svg)
 
 ![Voice to action: rules decide what a phrase means, a model only writes words](docs/diagrams/voice.svg)
